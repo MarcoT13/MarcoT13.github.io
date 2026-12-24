@@ -1,0 +1,131 @@
+{
+  "basics": {
+    "name": "Marco Truong",
+    "label": "Cybersecurity Student",
+    "image": "",
+    "email": "marco.truongcs@gmail.com",
+    "summary": "Cybersecurity student specializing in network security, web application security, and Cisco technologies. Two-time CyberChallenge.IT finalist with hands-on experience as a System Engineer.",
+    "location": {
+      "city": "Loreto",
+      "region": "Marche",
+      "countryCode": "IT"
+    },
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "MarcoT13",
+        "url": "https://github.com/MarcoT13"
+      },
+      {
+        "network": "LinkedIn",
+        "username": "marco-truong-691157281",
+        "url": "https://www.linkedin.com/in/marco-truong-691157281"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Fondazione Lega del Filo d'Oro E.T.S. Ente Filantropico",
+      "position": "System Engineer",
+      "location": "Osimo, Marche, Italy",
+      "startDate": "2025-05",
+      "endDate": "2025-11",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "CyberChallenge.IT",
+      "position": "CyberChallenge.IT 2025 Finalist",
+      "startDate": "2025-02",
+      "endDate": "2025-07",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "CyberChallenge.IT",
+      "position": "CyberChallenge.IT 2023 Finalist",
+      "startDate": "2023-02",
+      "endDate": "2023-07",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "Desa Pc",
+      "position": "Intern",
+      "location": "Loreto, Marche, Italy",
+      "startDate": "2023-03",
+      "endDate": "2023-04",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "Olimpiadi Italiane di Cybersicurezza (OliCyber.IT)",
+      "position": "Training Camp 1 Participant",
+      "startDate": "2023-01",
+      "endDate": "2023-01",
+      "summary": "",
+      "highlights": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Sapienza University of Rome",
+      "location": "Rome, Italy",
+      "area": "Cybersecurity",
+      "studyType": "Master's Degree",
+      "startDate": "2026",
+      "endDate": "2028"
+    },
+    {
+      "institution": "University of Camerino",
+      "location": "Camerino, Marche, Italy",
+      "area": "Computer Science (Scienze e Tecnologie Informatiche)",
+      "studyType": "Bachelor's Degree",
+      "startDate": "2023",
+      "endDate": "2026"
+    },
+    {
+      "institution": "CyberChallenge.IT",
+      "area": "Cybersecurity Training Program",
+      "studyType": "Program",
+      "startDate": "2023-02",
+      "endDate": "2023-07"
+    },
+    {
+      "institution": "IIS Enrico Mattei",
+      "area": "Computer Science and Telecommunications",
+      "studyType": "Technical High School Diploma",
+      "startDate": "2018",
+      "endDate": "2023"
+    },
+    {
+      "institution": "OliCyber.IT",
+      "area": "Italian Cybersecurity Olympiad Training",
+      "studyType": "Program",
+      "startDate": "2022-12",
+      "endDate": "2023-03"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "DigComp 2.2",
+      "icon": "fa-solid fa-certificate"
+    },
+    {
+      "name": "B1",
+      "icon": "fa-solid fa-language"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Networking & Infrastructure",
+      "icon": "fa-solid fa-network-wired",
+      "keywords": ["Cisco Technologies", "Network Security", "System Engineering"]
+    },
+    {
+      "name": "Application & Offensive Security",
+      "icon": "fa-solid fa-shield-halved",
+      "keywords": ["Web Application Security", "CTF Competitions"]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+# This file contains the social media links and usernames of the author.
+# The socials will be displayed in the order they are defined here.
+# For more options: https://github.com/george-gca/jekyll-socials
+
+email: marco.truongcs@gmail.com # your email address
+github_username: MarcoT13 # your GitHub username
+linkedin_username: marco-truong-691157281 # your LinkedIn profile slug
+# cv_pdf: /assets/rendercv/rendercv_output/Marco_Truong_CV.pdf # uncomment after RenderCV generates the PDF (or upload your own to assets/pdf/)
+# x_username: # your X/Twitter handle
+# mastodon_username: # your Mastodon handle
+# rss_icon: true # uncomment to show the RSS icon

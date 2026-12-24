@@ -1,0 +1,8 @@
+github_users:
+  - MarcoT13
+
+repo_description_lines_max: 2
+
+github_repos: []
+  # Add your GitHub repositories here in the format:
+  # - MarcoT13/your-repo-name

@@ -1,0 +1,91 @@
+cv:
+  name: Marco Truong
+  label: Cybersecurity Student
+  email: marco.truongcs@gmail.com
+  location: Loreto, Marche, Italy
+  image: ""
+  summary: Cybersecurity student specializing in network security, web application security, and Cisco technologies. Two-time CyberChallenge.IT finalist with hands-on experience as a System Engineer.
+
+  social_networks:
+    - network: GitHub
+      username: MarcoT13
+    - network: LinkedIn
+      username: marco-truong-691157281
+
+  sections:
+    Education:
+      - institution: Sapienza University of Rome
+        location: Rome, Italy
+        area: Cybersecurity
+        studyType: Master's Degree
+        start_date: 2026
+        end_date: 2028
+
+      - institution: University of Camerino
+        location: Camerino, Marche, Italy
+        area: Computer Science (Scienze e Tecnologie Informatiche)
+        studyType: Bachelor's Degree
+        start_date: 2023
+        end_date: 2026
+
+      - institution: CyberChallenge.IT
+        area: Cybersecurity Training Program
+        studyType: Program
+        start_date: 2023-02
+        end_date: 2023-07
+
+      - institution: IIS Enrico Mattei
+        area: Computer Science and Telecommunications
+        studyType: Technical High School Diploma
+        start_date: 2018
+        end_date: 2023
+
+      - institution: OliCyber.IT
+        area: Italian Cybersecurity Olympiad Training
+        studyType: Program
+        start_date: 2022-12
+        end_date: 2023-03
+
+    Experience:
+      - company: Fondazione Lega del Filo d'Oro E.T.S. Ente Filantropico
+        position: System Engineer
+        location: Osimo, Marche, Italy
+        start_date: 2025-05
+        end_date: 2025-11
+
+      - company: CyberChallenge.IT
+        position: CyberChallenge.IT 2025 Finalist
+        start_date: 2025-02
+        end_date: 2025-07
+
+      - company: CyberChallenge.IT
+        position: CyberChallenge.IT 2023 Finalist
+        start_date: 2023-02
+        end_date: 2023-07
+
+      - company: Desa Pc
+        position: Intern
+        location: Loreto, Marche, Italy
+        start_date: 2023-03
+        end_date: 2023-04
+
+      - company: Olimpiadi Italiane di Cybersicurezza (OliCyber.IT)
+        position: Training Camp 1 Participant
+        start_date: 2023-01
+        end_date: 2023-01
+
+    Skills:
+      - name: Networking & Infrastructure
+        icon: fa-solid fa-network-wired
+        keywords: "Cisco Technologies, Network Security, System Engineering"
+
+      - name: Application & Offensive Security
+        icon: fa-solid fa-shield-halved
+        keywords: "Web Application Security, CTF Competitions"
+
+    Certificates:
+      - name: DigComp 2.2
+        icon: fa-solid fa-certificate
+
+      - name: B1
+        icon: fa-solid fa-language
